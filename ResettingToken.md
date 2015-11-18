@@ -22,6 +22,7 @@ yubico-piv-tool -a change-puk -P 9876 -N 999999
 yubico-piv-tool -a change-puk -P 9876 -N 999999
 ```
 1. Reset the device with `yubico-piv-tool -a reset`
+1. Follow the instructions to [reset your ykneo-openpgp applet](https://developers.yubico.com/ykneo-openpgp/ResetApplet.html)
 
 ## Discussion
 
@@ -35,4 +36,5 @@ Lorum ipsim dolor sit amet.
 
 * InstallingYubicoPIVTool
 * [Yubico forum: PIV access interrupted during mgm-key reset](http://forum.yubico.com/viewtopic.php?f=26&t=1649)
+* [dev.yubico ykneo-openpgp Reset Applet]
 
